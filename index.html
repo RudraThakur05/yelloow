@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management</title>
+</head>
+
+<body bgcolor="#eef2f7">
+
+    <h2 align="center">Student Information Table</h2>
+
+    <table border="2" cellpadding="10" cellspacing="0" align="center" bgcolor="#ffffff" width="70%">
+        <caption><b>Registered Students</b></caption>
+
+        <thead bgcolor="#99ccff">
+            <tr>
+                <th rowspan="2">ID</th>
+                <th rowspan="2">Name</th>
+                <th colspan="3">Details</th>
+            </tr>
+            <tr bgcolor="#cce5ff">
+                <th>Age</th>
+                <th>Course</th>
+                <th>Gender</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Rudra</td>
+                <td>20</td>
+                <td>Computer Science</td>
+                <td>Male</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Aatif</td>
+                <td>22</td>
+                <td>Information Technology</td>
+                <td>Male</td>
+            </tr>
+        </tbody>
+
+        <tfoot bgcolor="#dddddd">
+            <tr>
+                <td colspan="5" align="center">
+                    Total Students: 2
+                </td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <br><br>
+
+    <h2 align="center">Student Registration Form</h2>
+
+    <form align="center">
+        <fieldset>
+            <legend><b>Personal Details</b></legend>
+
+            Name:<br>
+            <input type="text" placeholder="Enter full name" required><br><br>
+
+            Email:<br>
+            <input type="email" placeholder="example@email.com" required><br><br>
+
+            Phone:<br>
+            <input type="tel" placeholder="10-digit number"><br><br>
+
+            Date of Birth:<br>
+            <input type="date"><br><br>
+
+            Gender:<br>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>Academic Details</b></legend>
+
+            Age:<br>
+            <input type="number" min="16" max="60"><br><br>
+
+            Course:<br>
+            <select multiple size="5">
+                <option>Computer Science</option>
+                <option>Information Technology</option>
+                <option>Mechanical Engineering</option>
+                <option>Civil Engineering</option>
+                <option>Electrical Engineering</option>
+                <option>Electronics Engineering</option>
+                <option>Artificial Intelligence</option>
+                <option>Data Science</option>
+            </select>
+            <br><br>
+
+            Preferred Language:<br>
+            <input list="languages">
+            <datalist id="languages">
+                <option>Python</option>
+                <option>Java</option>
+                <option>C</option>
+                <option>C++</option>
+                <option>JavaScript</option>
+            </datalist>
+            <br><br>
+
+            Upload Photo:<br>
+            <input type="file"><br><br>
+        </fieldset>
+
+        <br>
+
+        <input type="checkbox" required> I agree to the terms and conditions
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>
